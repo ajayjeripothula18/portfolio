@@ -34,3 +34,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+# Netlify
+.netlify
+.netlify/
+
+# Agent/Workspace
+.project
+.agent
+.gemini

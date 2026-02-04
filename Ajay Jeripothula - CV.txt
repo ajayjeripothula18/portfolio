@@ -1,0 +1,87 @@
+AJAY JERIPOTHULA
+ajayjeripothula705@gmail.com | | +91 9966151953
+Vijayanagar Colony, Masab Tank, Hyderabad
+EDUCATION
+JB Institute of Engineering and Technology, Hyderabad
+May 2023
+Bachelor of Technology,
+Stream : Computer Science and Technology
+GPA: 8.2
+TS Board of Intermediate
+March 2019
+TS Residential Junior College
+Maths, Physics and Chemistry
+Marks : 948
+EXPERIENCE
+Hypermiles TravelTech Pvt Ltd– Technical Team Lead, Hyderabad
+November 2024 – Present
+Working on a microservices-based online travel booking ecosystem (flights, hotels, buses).
+Working on building a multi-tenant SaaS application.
+Built backend services using Nest JS, TypeScript, MySQL, and Redis, following a schema-per-service database architecture.
+Built frontend services using React JS, HTML, CSS, and JavaScript.
+Implemented JWT and OAuth2 authentication, and Redis multi-level caching to optimize performance.
+Designed and deployed services using Docker, Kubernetes, and RabbitMQ, ensuring scalability and event-driven communication.
+Actively contributing to system architecture, API design, and CI/CD pipelines.
+Actively maintaining the landing page websites and CRM portal.
+Integrated new technologies into existing systems, increasing capabilities and improving overall performance.
+Developed scalable and maintainable code, ensuring long-term stability of the software.
+Eidiko System Integrators – Software Engineer, Hyderabad
+June 2023 – August 2024t
+Contributed to the successful deployment of banking microservices by developing and maintaining scalable applications using Java Spring Boot and IBM API Connect, enhancing system efficiency by 30%.
+Utilized IBM DataPower and App Connect to integrate various systems, ensuring seamless data flow within banking projects.
+Effectively collaborated with senior developers on various projects.
+Developed reusable components that significantly reduced development effort on multiple projects.
+Implemented effective debugging strategies, resulting in fewer software defects and increased reliability.
+Consistently met project deadlines by effectively managing time and prioritizing tasks according to importance.
+Analyzed proposed technical solutions based on customer requirements.
+Tested methodology with writing and execution of test plans, debugging and testing scripts and tools.
+Collaborated with management, internal and development partners regarding software application design status and project progress.
+Happy Trails Travel – Contract
+2 Weeks
+Spearheaded end-to-end delivery of a mobile-first travel website, encompassing requirements gathering, wireframing, development, CI/CD deployment, and post-launch maintenance.
+Translated business requirements into technical architecture and implementation plans, securing stakeholder alignment on project scope and milestones.
+Designed and iterated mobile-first wireframes based on client feedback to accelerate approvals and reduce rework.
+Engineered a performant and maintainable frontend using HTML5, CSS3, and Vanilla JavaScript, prioritizing optimized load time, cross-browser compatibility, and responsive design.
+Integrated lead-capture functionality with server-side validation and Google Sheets tracking, providing non-technical stakeholders with real-time lead visibility. Website link : www.happytrailstravel.in
+
+ACADEMIC PROJECTS
+AI-Based E-Commerce Chatbot  – College Major Project
+Published in IJSRSET (Peer-Reviewed Journal)
+Designed and developed an AI-driven web-based chatbot to assist users with product discovery, query resolution, and purchase guidance in an e-commerce context.
+Implemented NLP-based intent recognition and response handling to simulate human-like shopping assistance and reduce manual customer support effort.
+Built the chatbot interface using HTML, CSS, JavaScript, with backend logic for query processing and response generation.
+Designed conversation flows for product search, order-related queries, and FAQs to improve user engagement and task completion.
+Evaluated chatbot accuracy and usability through test conversations and scenario-based validation.
+Authored and published a research paper detailing system architecture, algorithms, and experimental results in IJSRSET
+(Article ID : IJSRSET2310280)
+LEADERSHIP EXPERIENCE AND ACTIVITIES
+Eidiko System Integrators – Software Engineer, Hyderabad
+June 2023 – August 2024
+
+Led and mentored a team of 10 junior developers, delivering structured training on core technologies, development workflows, and real-world production practices.
+Designed and ran weekly technical reviews, code walkthroughs, and knowledge-sharing sessions to improve code quality and problem-solving skills.
+Conducted mock technical interviews and evaluation sessions to prepare team members for client-facing work and internal assessments.
+Translated real production work into practical learning material, bridging the gap between theoretical knowledge and real-time project execution.
+Acted as the primary technical point of contact for clarifications, debugging guidance, and architectural decision explanations.
+ADDITIONAL INFORMATION
+Hypermiles TravelTech Pvt Ltd– Technical Team Lead, Hyderabad
+
+Currently lead and mentor 3 fresher developers, overseeing onboarding, skill development, and task execution as the team lead.
+Assigned work based on individual skill levels, reviewed deliverables, and ensured alignment with project standards and timelines.
+Provided hands-on guidance, code reviews, and continuous feedback to accelerate junior developer productivity and autonomy.
+November 2024 – Present
+
+PERSONAL INFORMATION
+Date of Birth      :  18th September 2000
+Marital Status :  Single 
+Nationality        :  Indian
+Git profile      : https://github.com/ajayjeripothula18
+LinkedIn :  https://in.linkedin.com/in/ajayjeripothula1809
+Technical Skills: 
+Programming: Java, JavaScript, TypeScript, C++, SQL, HTML/CSS
+Frameworks & Backend: Spring Boot, NestJS, Express.js
+Databases: MySQL, PostgreSQL
+DevOps & Cloud: Docker, Kubernetes, Jenkins, Git, Redis, CI/CD pipelines
+API Development: REST APIs, IBM API Connect, DataPower, Postman, SoapUI
+Tools & IDEs: VS Code, Eclipse, Cursor AI IDE, Kiro Dev, Google Anti gravity
+AI Coding Agents : claude Code, Google Gemini 3 pro
